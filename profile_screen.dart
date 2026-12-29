@@ -82,7 +82,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
               usdaApiKey: _usdaCtrl.text.trim().isEmpty ? 'DEMO_KEY' : _usdaCtrl.text.trim(),
             );
             await widget.state.updateProfile(u);
-            if (!mounted) return;
+            if (!context.mounted) return;
             ScaffoldMessenger.of(context).showSnackBar(
               SnackBar(content: Text('Saved! Daily target: ${u.dailyCalorieTarget} kcal')),
             );
@@ -95,7 +95,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
           label: const Text('Copy JSON Backup'),
           onPressed: () async {
             await Clipboard.setData(ClipboardData(text: widget.state.exportBackupJson()));
-            if (!mounted) return;
+            if (!context.mounted) return;
             ScaffoldMessenger.of(context).showSnackBar(
               const SnackBar(content: Text('Backup copied!')),
             );

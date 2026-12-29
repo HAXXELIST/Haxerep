@@ -181,7 +181,7 @@ class _AnatomyStudioScreenState extends State<AnatomyStudioScreen> {
                   children: [
                     Text('3D Front & Back Studio',
                         style: TextStyle(fontSize: 16, fontWeight: FontWeight.w800, color: Colors.white)),
-                    Text('Multi-muscle Fit'distance videos',
+                    Text("Multi-muscle Fit'distance videos",
                         style: TextStyle(fontSize: 10, color: Colors.white54)),
                   ],
                 ),

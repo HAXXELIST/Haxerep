@@ -66,7 +66,7 @@ class _TripleRingsPainter extends CustomPainter {
   void _drawRing(Canvas canvas, Offset center, double radius, double stroke,
       double progress, Color color) {
     final bgPaint = Paint()
-      ..color = color.withOpacity(0.18)
+      ..color = color.withValues(alpha: 0.18)
       ..style = PaintingStyle.stroke
       ..strokeWidth = stroke
       ..strokeCap = StrokeCap.round;
